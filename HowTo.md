@@ -28,7 +28,7 @@ python -m SimpleHttpServer 8000
 
 #### Running gngr tests
 
-1. Start gngr with the -grinder-key=xyz flag (substitute xyz with any key of your choice).
+1. Start gngr with the `-grinder-key=xyz` flag (substitute xyz with any key of your choice).
 2. `sbt run compare gngr <key>`
 
 ### Viewing the report
