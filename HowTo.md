@@ -37,3 +37,4 @@ python -m SimpleHttpServer 8000
 2. load the following url into a browser: `http://localhost:8001/grinder/report.html`
 3. Click `submit`. By default, this will compare the latest grinder run with the gngr baseline.
 4. The tests results will be categorized as regressions, fails, progressions and passes.
+5. You can click on the test results to see the screenshots.
