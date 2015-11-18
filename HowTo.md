@@ -1,9 +1,17 @@
 ### Installation
 
-```
+```sh
 git clone git@github.com:UprootLabs/grinder.git
 git clone git@github.com:UprootStaging/grinderBaselines.git
+```
+Now, link or copy the css tests folder:
+```
+ln -s grinderBaselines/nightly-unstable grinder/nightly-unstable
+```
+or
+```
 cp -r grinderBaselines/nightly-unstable grinder/
+```
 mkdir -p grinder/data/screenshot
 ```
 
